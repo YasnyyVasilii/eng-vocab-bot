@@ -1,11 +1,12 @@
 import asyncio
 import json
+import logging
 import os
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from aiogram import Bot, Dispatcher, F
-from aiogram.filters import CommandStart
+from aiogram.filters import Command, CommandStart
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message
 from dotenv import load_dotenv
 from supabase import Client, create_client
@@ -181,9 +182,34 @@ async def on_answer(callback: CallbackQuery) -> None:
         await send_next_card(callback.message.chat.id, user_id)
 
 
+@dp.message(Command("stats"))
+async def cmd_stats(message: Message) -> None:
+    user_id = message.from_user.id
+    now_iso = datetime.now(timezone.utc).isoformat()
+
+    all_res = (
+        supabase.table("progress")
+        .select("word_id, repetitions, next_review_at")
+        .eq("telegram_id", user_id)
+        .execute()
+    )
+    rows = all_res.data or []
+    total_seen = len(rows)
+    due_now = sum(1 for r in rows if r["next_review_at"] <= now_iso)
+    total_words = len(WORDS)
+
+    await message.answer(
+        f"<b>Ваш прогресс</b>\n"
+        f"Изучается / просмотрено слов: <b>{total_seen}</b> из <b>{total_words}</b>\n"
+        f"Ждут повторения сейчас: <b>{due_now}</b>",
+        parse_mode="HTML",
+    )
+
+
 async def main() -> None:
     await dp.start_polling(bot)
 
 
 if __name__ == "__main__":
+    logging.basicConfig(level=logging.INFO)
     asyncio.run(main())

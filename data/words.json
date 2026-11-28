@@ -1,18 +1,290 @@
 [
-    {
-      "id": 1,
-      "word": "resilient",
-      "transcription": "/rɪˈzɪl.i.ənt/",
-      "level": "B2",
-      "translation": "устойчивый, способный быстро восстанавливаться",
-      "example": "She remained resilient after a long day of training."
-    },
-    {
-      "id": 2,
-      "word": "nuance",
-      "transcription": "/ˈnjuː.ɑːns/",
-      "level": "B2",
-      "translation": "нюанс, тонкое различие",
-      "example": "There is a subtle nuance between these two phrases."
-    }
-  ]
+      {
+        "id": 1,
+        "word": "lever",
+        "transcription": "/ˈliː.vər/",
+        "level": "B2",
+        "translation": "рычаг",
+        "example": "She pulled the lever to release the latch."
+      },
+      {
+        "id": 2,
+        "word": "dart out",
+        "transcription": "/dɑːt aʊt/",
+        "level": "B2",
+        "translation": "выскочить наружу",
+        "example": "He darted out of the room before anyone noticed."
+      },
+      {
+        "id": 3,
+        "word": "embody",
+        "transcription": "/ɪmˈbɒd.i/",
+        "level": "C1",
+        "translation": "воплощать",
+        "example": "Her work embodies years of careful research."
+      },
+      {
+        "id": 4,
+        "word": "hinder",
+        "transcription": "/ˈhɪn.dər/",
+        "level": "B2",
+        "translation": "препятствовать",
+        "example": "Heavy rain hindered the rescue team."
+      },
+      {
+        "id": 5,
+        "word": "refine",
+        "transcription": "/rɪˈfaɪn/",
+        "level": "B2",
+        "translation": "усовершенствовать",
+        "example": "We need to refine the pitch before tomorrow's call."
+      },
+      {
+        "id": 6,
+        "word": "refinement",
+        "transcription": "/rɪˈfaɪn.mənt/",
+        "level": "C1",
+        "translation": "улучшение, доработка",
+        "example": "The latest update brings several UI refinements."
+      },
+      {
+        "id": 7,
+        "word": "nudge",
+        "transcription": "/nʌdʒ/",
+        "level": "B2",
+        "translation": "подтолкнуть",
+        "example": "He gave her shoulder a gentle nudge."
+      },
+      {
+        "id": 8,
+        "word": "snot",
+        "transcription": "/snɒt/",
+        "level": "B2",
+        "translation": "сопли (разг.)",
+        "example": "Grab a tissue, you have snot on your sleeve."
+      },
+      {
+        "id": 9,
+        "word": "devastation",
+        "transcription": "/ˌdev.əˈsteɪ.ʃən/",
+        "level": "C1",
+        "translation": "опустошение, разрушение",
+        "example": "The storm left widespread devastation along the coast."
+      },
+      {
+        "id": 10,
+        "word": "possess",
+        "transcription": "/pəˈzes/",
+        "level": "B2",
+        "translation": "обладать",
+        "example": "She possesses strong analytical skills."
+      },
+      {
+        "id": 11,
+        "word": "seal off",
+        "transcription": "/siːl ɒf/",
+        "level": "B2",
+        "translation": "запечатать, перекрыть",
+        "example": "Police sealed off the building after the incident."
+      },
+      {
+        "id": 12,
+        "word": "caveat",
+        "transcription": "/ˈkeɪ.vi.æt/",
+        "level": "C1",
+        "translation": "предостережение, оговорка",
+        "example": "The plan works well, with one major caveat."
+      },
+      {
+        "id": 13,
+        "word": "entice",
+        "transcription": "/ɪnˈtaɪs/",
+        "level": "C1",
+        "translation": "соблазнять, заманивать",
+        "example": "Discounts were used to entice new customers."
+      },
+      {
+        "id": 14,
+        "word": "odds",
+        "transcription": "/ɒdz/",
+        "level": "B2",
+        "translation": "шансы",
+        "example": "The odds of winning were stacked against us."
+      },
+      {
+        "id": 15,
+        "word": "frenzied",
+        "transcription": "/ˈfren.zid/",
+        "level": "C1",
+        "translation": "безумный, лихорадочный",
+        "example": "There was a frenzied rush for tickets at noon."
+      },
+      {
+        "id": 16,
+        "word": "beak",
+        "transcription": "/biːk/",
+        "level": "B1",
+        "translation": "клюв",
+        "example": "The bird cracked the seed with its beak."
+      },
+      {
+        "id": 17,
+        "word": "sluggish",
+        "transcription": "/ˈslʌɡ.ɪʃ/",
+        "level": "B2",
+        "translation": "вялый, медлительный",
+        "example": "I always feel sluggish after a heavy lunch."
+      },
+      {
+        "id": 18,
+        "word": "deceiving",
+        "transcription": "/dɪˈsiː.vɪŋ/",
+        "level": "B2",
+        "translation": "обманчивый",
+        "example": "Appearances can be deceiving."
+      },
+      {
+        "id": 19,
+        "word": "don't get me wrong",
+        "transcription": "/dəʊnt ɡet mi rɒŋ/",
+        "level": "B1",
+        "translation": "не поймите меня неправильно",
+        "example": "Don't get me wrong, I like the idea, just not the timing."
+      },
+      {
+        "id": 20,
+        "word": "not that I know of",
+        "transcription": "/nɒt ðæt aɪ nəʊ ɒv/",
+        "level": "B2",
+        "translation": "насколько я знаю, нет",
+        "example": "Has he replied yet? Not that I know of."
+      },
+      {
+        "id": 21,
+        "word": "threatened",
+        "transcription": "/ˈθret.ənd/",
+        "level": "B2",
+        "translation": "под угрозой",
+        "example": "Several local species are now threatened."
+      },
+      {
+        "id": 22,
+        "word": "orchid",
+        "transcription": "/ˈɔː.kɪd/",
+        "level": "B2",
+        "translation": "орхидея",
+        "example": "She watered the white orchid on the windowsill."
+      },
+      {
+        "id": 23,
+        "word": "demure",
+        "transcription": "/dɪˈmjʊər/",
+        "level": "C1",
+        "translation": "скромный, сдержанный",
+        "example": "She gave a demure smile and looked down."
+      },
+      {
+        "id": 24,
+        "word": "solivagant",
+        "transcription": "/sɒˈlɪv.ə.ɡənt/",
+        "level": "C2",
+        "translation": "странствующий в одиночестве, безрассудный странник",
+        "example": "He took a solivagant walk through the quiet streets at dawn."
+      },
+      {
+        "id": 25,
+        "word": "impaired",
+        "transcription": "/ɪmˈpeəd/",
+        "level": "B2",
+        "translation": "ослабленный, нарушенный (в словаре опечатка impared)",
+        "example": "Lack of sleep can seriously impair your concentration."
+      },
+      {
+        "id": 26,
+        "word": "slob",
+        "transcription": "/slɒb/",
+        "level": "B2",
+        "translation": "неряха",
+        "example": "Don't be a slob — pick up your socks."
+      },
+      {
+        "id": 27,
+        "word": "custody",
+        "transcription": "/ˈkʌs.tə.di/",
+        "level": "B2",
+        "translation": "опека, стража",
+        "example": "They reached an agreement over joint custody."
+      },
+      {
+        "id": 28,
+        "word": "amplified",
+        "transcription": "/ˈæm.plɪ.faɪd/",
+        "level": "B2",
+        "translation": "усиленный",
+        "example": "The speaker's voice was amplified through the hall."
+      },
+      {
+        "id": 29,
+        "word": "interstellar",
+        "transcription": "/ˌɪn.təˈstel.ər/",
+        "level": "B2",
+        "translation": "межзвёздный",
+        "example": "Scientists study dust moving through interstellar space."
+      },
+      {
+        "id": 30,
+        "word": "arousal",
+        "transcription": "/əˈraʊ.zəl/",
+        "level": "C1",
+        "translation": "пробуждение, возбуждение",
+        "example": "Sudden noise triggers physiological arousal."
+      },
+      {
+        "id": 31,
+        "word": "landing efforts",
+        "transcription": "/ˈlæn.dɪŋ ˈef.əts/",
+        "level": "B2",
+        "translation": "усилия по приземлению",
+        "example": "Crosswinds complicated the landing efforts."
+      },
+      {
+        "id": 32,
+        "word": "impending",
+        "transcription": "/ɪmˈpen.dɪŋ/",
+        "level": "C1",
+        "translation": "предстоящий, надвигающийся",
+        "example": "Dark clouds signaled an impending storm."
+      },
+      {
+        "id": 33,
+        "word": "audacity",
+        "transcription": "/ɔːˈdæs.ə.ti/",
+        "level": "C1",
+        "translation": "дерзость",
+        "example": "I admire the audacity of starting from scratch."
+      },
+      {
+        "id": 34,
+        "word": "indigenous",
+        "transcription": "/ɪnˈdɪdʒ.ɪ.nəs/",
+        "level": "B2",
+        "translation": "коренной, местный",
+        "example": "Indigenous plants are well adapted to the local climate."
+      },
+      {
+        "id": 35,
+        "word": "resilient",
+        "transcription": "/rɪˈzɪl.i.ənt/",
+        "level": "B2",
+        "translation": "устойчивый, способный быстро восстанавливаться",
+        "example": "She remained resilient after a long day of training."
+      },
+      {
+        "id": 36,
+        "word": "nuance",
+        "transcription": "/ˈnjuː.ɑːns/",
+        "level": "B2",
+        "translation": "нюанс, тонкое различие",
+        "example": "There is a subtle nuance between these two phrases."
+      }
+    ]
